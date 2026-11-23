@@ -1,12 +1,11 @@
 # Olá, eu sou o Leonardo!
 
-### Engenheiro de IA & Pesquisador em Inteligência Artificial e Robótica 
+### Data Science - Computer Science
 
 Sou estudante de **Ciência da Computação** e atuo na intersecção entre inteligência artificial e robótica física. 
-Meu foco é desenvolver soluções inteligentes que dão vida a hardwares, **integrando visão computacional**, **processamento de linguagem natural (NLP) e arquiteturas RAG com sistemas robóticos do mundo real**.
+Meu foco é desenvolver soluções inteligentes que entreguem resultado e impacto solucionando problemas do mundo real, **integrando visão computacional**, **processamento de linguagem natural (NLP) e arquiteturas RAG com sistemas robóticos do mundo real**.
 
-- Desenvolvi arquiteturas de IA e integração de software para robôs humanoides, além de ter trabalhado com múltiplas plataformas robóticas (**NAO V5, Cruzr, Temi, Sanbot Elf, Unitree G1/Go1/Go2 e Pepper**).
-- Aprofundando estudos em **Deep Learning, LangGraph, FastAPI e modelagem de Agentes RAG**.
+- Aprofundando estudos em **Machine Learning, Deep Learning, LangGraph, FastAPI e modelagem de Agentes RAG**.
 - Lidero projetos práticos de IA aplicada, incluindo o desenvolvimento de soluções com Redes Neurais Convolucionais para a área da saúde.
 - Curiosidade: Nas horas vagas, gosto de explorar engenharia reversa em sistemas clássicos e programar em C/Assembly.
 
@@ -39,7 +38,6 @@ Meu foco é desenvolver soluções inteligentes que dão vida a hardwares, **int
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 
 **Frontend & Mobile:**  
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=for-the-badge&logo=react&logoColor=black)
