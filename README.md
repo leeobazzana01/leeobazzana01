@@ -46,13 +46,6 @@ Meu foco é desenvolver soluções inteligentes que entreguem resultado e impact
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
----
-
-### GitHub Stats
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leeobazzana01&layout=compact&langs_count=7&theme=dracula"/>
-</div>
+![Linux](https://shields.io)
 
 ---
